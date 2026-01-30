@@ -1,16 +1,219 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Examen</title>
+
+  <style>
+    body{
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      line-height: 1.45;
+      margin: 24px;
+      color: #111;
+    }
+
+    .exam-rules{
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 16px 18px;
+      background: #fafafa;
+      max-width: 980px;
+      margin-bottom: 18px;
+    }
+
+    .exam-rules h2{
+      margin: 0 0 10px 0;
+    }
+
+    .exam-rules ul{
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .packages{
+      margin-top: 12px;
+      padding: 10px 12px;
+      border: 1px solid #e5e5e5;
+      border-radius: 10px;
+      background: #fff;
+    }
+
+    .packages h3{
+      margin: 0 0 6px 0;
+      font-size: 1rem;
+    }
+
+    .packages p{
+      margin: 6px 0;
+    }
+
+    code{
+
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    pre{
+      background: #0b0f14;
+      color: #e6edf3;
+      padding: 12px;
+      border-radius: 10px;
+      overflow-x: auto;
+    }
+
+    .img-center{
+      display: block;
+      margin: 12px auto;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .ex-list{
+      max-width: 980px;
+      padding-left: 18px;
+    }
+
+    .ex{
+      margin-bottom: 18px;
+    }
+
+    .ex h3{
+      margin: 0 0 6px 0;
+      font-size: 1.05rem;
+    }
+
+    .meta{
+      margin: 6px 0 10px 0;
+      color: #333;
+    }
+
+    .pill{
+      display: inline-block;
+      margin-left: 6px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #eef2ff;
+      border: 1px solid #dbeafe;
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
+
 <body>
-    <img src="ej1.png" alt=""><br>
-    <img src="ej2.png" alt=""><br>
-    <img src="ej3.png" alt=""><br>
-    <img src="ej5.png" alt=""><br>
-    <img src="ej6.png" alt=""><br>
+
+  <section class="exam-rules">
+    <h2>Normas</h2>
+    <ul>
+      <li><strong>Trabajo individual.</strong></li>
+      <li>Puedes usar <strong>JavaDoc</strong> y <strong>apuntes de Moodle</strong> (sin internet).</li>
+      <li>Se valora: <strong>corrección</strong>, <strong>orden</strong>, <strong>nombres claros</strong>, <strong>no repetir código</strong>, <strong>manejo de errores</strong>.</li>
+      <li><strong>Será anulado el examen si se usa alguna IA para resolverlo.</strong></li>
+      <li>Puedes crear un proyecto con el siguiente script: <a href="codigo/generateProyecto.sh">generateProyecto.sh</a></li>
+    </ul>
+
+    <div class="packages">
+      <h3>Entrega (Moodle)</h3>
+      <p>
+        Entrega un <strong>.zip</strong> con tu proyecto. Tu código debe estar en
+        <code>src/main/java</code> siguiendo estos <strong>paquetes obligatorios</strong>:
+      </p>
+      <p>
+        <strong>Ejercicio 1:</strong> <code>es.iescamas.programacion.ej1</code><br>
+        <strong>Ejercicio 2:</strong> <code>es.iescamas.programacion.ej2</code><br>
+        <strong>Ejercicio 3:</strong> <code>es.iescamas.programacion.ej3</code><br>
+        <strong>Ejercicio 4:</strong> <code>es.iescamas.programacion.ej4</code><br>
+        <strong>Ejercicio 5:</strong> <code>es.iescamas.programacion.ej5</code>
+      </p>
+    </div>
+  </section>
+
+  <ol class="ex-list">
+
+    <li class="ex">
+      <h3>Ejercicio 1 <span class="pill">2 puntos · Dificultad baja</span> — Suma de matrices</h3>
+      <p class="meta">
+        Dadas dos matrices de enteros del mismo tamaño, como
+        <code>{{1, 2, 3}, {4, 5, 6}, {7, 8, 9}}</code> y
+        <code>{{9, 8, 7}, {6, 5, 4}, {3, 2, 1}}</code>,
+        implementa un método que realice la suma de ambas matrices y devuelva la matriz resultante.
+        El ejercicio debe funcionar para cualquier dimensión, siempre que ambas matrices tengan igual tamaño.
+      </p>
+      <p><strong>Package:</strong> <code>es.iescamas.programacion.ej1</code></p>
+      <img src="suma.png" alt="Suma de matrices" class="img-center">
+    </li>
+
+    <li class="ex">
+      <h3>Ejercicio 2 <span class="pill">2 puntos · Dificultad baja</span> — Combinación de arrays</h3>
+      <p class="meta">
+        Dados dos arrays de caracteres, implementa un método que combine los elementos alternando uno de cada array,
+        y devuelva un nuevo array resultante. Además, todas las letras mayúsculas deben convertirse a minúsculas.
+      </p>
+      <p><strong>Package:</strong> <code>es.iescamas.programacion.ej2</code></p>
+      <img src="arreglo-caracteres-java-2.JPG" alt="Combinación de arrays de caracteres" class="img-center">
+    </liazapa.pdf
+    </li>
+
+    <li class="ex">
+      <h3>Ejercicio 3 <span class="pill">2 puntos · Dificultad media</span> — Suma de diagonal secundaria</h3>
+      <p class="meta">
+        Dada una matriz cuadrada de enteros (cualquier tamaño), implementa un método que calcule la suma de los elementos
+        de la diagonal secundaria.
+      </p>
+      <p><strong>Package:</strong> <code>es.iescamas.programacion.ej3</code></p>
+      <img src="Matriz_tipos005.jpg" alt="Diagonal secundaria" class="img-center" style="width:25%;">
+    </li>
+
+    <li class="ex">
+      <h3>Ejercicio 4 <span class="pill">2 puntos · Dificultad media</span> — Ordenación alfabética</h3>
+      <p class="meta">
+        Dado un array de cadenas en minúsculas, por ejemplo:
+        <code>String[] miArray = {"pera", "manzana", "uva", "naranja", "kiwi"}</code>,
+        implementa un método que lo ordene alfabéticamente.
+      </p>
+      <p><strong>Package:</strong> <code>es.iescamas.programacion.ej4</code></p>
+    </li>
+
+    <li class="ex">
+      <h3>Ejercicio 5 <span class="pill">2 puntos · Dificultad media</span> — Generador de informe con StringBuilder</h3>
+      <p class="meta">
+        Implementa un método que genere un informe en texto a partir de un array de usuarios
+        (nombre, edad, email y ciudad) usando obligatoriamente <strong>StringBuilder</strong>.
+        No se permite concatenar con <code>+</code> dentro de bucles.
+      </p>
+
+      <p><strong>Package:</strong> <code>es.iescamas.programacion.ej5</code></p>
+
+      <p><strong>Formato exacto del informe:</strong></p>
+      <pre>INFORME USUARIOS
+================
+1) Ana (20) - ana@gmail.com - Sevilla
+2) Luis (18) - luis@outlook.com - Camas
+TOTAL: 2</pre>
+
+      <p><strong>Requisitos:</strong></p>
+      <ul>
+        <li>El método debe llamarse <code>public static String generarInforme(Usuario[] usuarios)</code>
+          (o <code>String[]</code> si no se usa la clase Usuario).</li>
+        <li>Si <code>usuarios == null</code> → lanzar <code>IllegalArgumentException("array null")</code>.</li>
+        <li>Si un elemento del array es <code>null</code>, debe ignorarse (no imprimirlo).</li>
+        <li>El contador (<code>1)</code>, <code>2)</code>, …) debe contar solo usuarios no nulos.</li>
+        <li>Al final debe aparecer <code>TOTAL: X</code> con el número de usuarios impresos.</li>
+        <li><strong>Obligatorio:</strong> usar <code>StringBuilder</code> y <code>append()</code>.</li>
+      </ul>
+
+      <p><strong>Ejemplo de uso:</strong></p>
+      <pre><code>Usuario[] usuarios = {
+  new Usuario("Ana", 20, "ana@gmail.com", "Sevilla"),
+  null,
+  new Usuario("Luis", 18, "luis@outlook.com", "Camas")
+};
+
+System.out.println(generarInforme(usuarios));</code></pre>
+    </li>
+
+  </ol>
+
 </body>
 </html>
