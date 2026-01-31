@@ -4,6 +4,10 @@ import java.util.Arrays;
 
 import es.iescamas.programacion.ej1.CalculoMatriz;
 import es.iescamas.programacion.ej2.AyudaCaracteres;
+import es.iescamas.programacion.ej3.DiagonalMatriz;
+import es.iescamas.programacion.ej4.Palabras;
+import es.iescamas.programacion.ej5.GestorUsuario;
+import es.iescamas.programacion.ej5.Usuario;
 
 /**
  * Hello world!
@@ -14,9 +18,36 @@ public class App {
         
         //pruebaEjercicio1();
         //pruebaEjercicio2();
-        pruebaEjercicio3();
+      //  pruebaEjercicio3();
+        //pruebaEjercicio4();
+        pruebaEjercicio5();
         System.out.println("Fin");
     }
+    
+    private static void pruebaEjercicio5() {
+    	Usuario[] usuarios = {
+    			  new Usuario("Ana", 20, "ana@gmail.com", "Sevilla"),
+    			  null,
+    			  new Usuario("Luis", 18, "luis@outlook.com", "Camas")
+    			};
+
+    			System.out.println(generarInforme(usuarios));
+		
+	}
+
+	private static String generarInforme(Usuario[] usuarios) {
+		
+		return GestorUsuario.generarInforme(usuarios);
+	}
+
+	public static void pruebaEjercicio4() {
+    	String[] miArray = {"pera", "manzana", "uva", "naranja", "kiwi"};
+    	Palabras palabras = new Palabras(miArray);
+    	palabras.ordenadar();
+    	System.out.println(palabras.toString());
+    
+    }
+    
     public static void pruebaEjercicio2() {
     	
     	char[] palabra1 = {'H','o','l','a'};
@@ -28,8 +59,11 @@ public class App {
     }
     
     public static void pruebaEjercicio3() {
+    	int matriz[][] = {{0,0,1}, {0,1,0}, {1,0,0}};
     	
-    }
+    	int total = DiagonalMatriz.calculaSecundaria(matriz);
+    	System.out.println("Total: "  + total);
+     }
     
     public static void pruebaEjercicio1() {
     	/**
