@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Prueba 2TRI - Programación</title>
+  <title>Prueba 3TRI - Programación</title>
 
   <link rel="preconnect" href="https://cdn.jsdelivr.net">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -11,24 +12,18 @@
 
   <style>
     code{
-  font-family: "Fira Code", "Consolas", "Courier New", monospace;
-  font-weight: 600;
-  font-size: 0.95rem;
-
-  color: #0b0f14;
-  background: linear-gradient(135deg, #fff3a3, #ffe066);
-
-  padding: 3px 8px;
-  border-radius: 6px;
-
-  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
-}
-    .value {
-      color:#0b1220;
+      font-family: "Fira Code", "Consolas", "Courier New", monospace;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: #0b0f14;
+      background: linear-gradient(135deg, #fff3a3, #ffe066);
+      padding: 3px 8px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.1);
     }
-    .label{
-      color:#0d6efd;
-    }
+    .value { color:#0b1220; }
+    .label { color:#0d6efd; }
+
     :root{
       --brand:#0d6efd;
       --brand-soft:#eaf2ff;
@@ -122,9 +117,7 @@
       flex-shrink:0;
     }
 
-    .info-list li{
-      margin-bottom:.55rem;
-    }
+    .info-list li{ margin-bottom:.55rem; }
 
     .mini-label{
       display:inline-block;
@@ -135,29 +128,10 @@
       border:1px solid transparent;
     }
 
-    .mini-primary{
-      background:var(--brand-soft);
-      color:var(--brand);
-      border-color:#cfe2ff;
-    }
-
-    .mini-success{
-      background:var(--success-soft);
-      color:#146c43;
-      border-color:#c7eed8;
-    }
-
-    .mini-warning{
-      background:var(--warning-soft);
-      color:#997404;
-      border-color:#fde8a5;
-    }
-
-    .mini-danger{
-      background:var(--danger-soft);
-      color:#b42318;
-      border-color:#fecdd3;
-    }
+    .mini-primary{ background:var(--brand-soft); color:var(--brand); border-color:#cfe2ff; }
+    .mini-success{ background:var(--success-soft); color:#146c43; border-color:#c7eed8; }
+    .mini-warning{ background:var(--warning-soft); color:#997404; border-color:#fde8a5; }
+    .mini-danger{ background:var(--danger-soft); color:#b42318; border-color:#fecdd3; }
 
     .meta-grid{
       display:grid;
@@ -174,16 +148,8 @@
       backdrop-filter: blur(8px);
     }
 
-    .meta-item .label{
-      font-size:.85rem;
-      opacity:.9;
-      margin-bottom:.3rem;
-    }
-
-    .meta-item .value{
-      font-weight:700;
-      font-size:1rem;
-    }
+    .meta-item .label{ font-size:.85rem; opacity:.9; margin-bottom:.3rem; }
+    .meta-item .value{ font-weight:700; font-size:1rem; }
 
     .exercise-card{
       border:1px solid var(--line);
@@ -212,9 +178,7 @@
       color:#0f172a;
     }
 
-    .exercise-body{
-      padding:20px;
-    }
+    .exercise-body{ padding:20px; }
 
     .score-badge{
       display:inline-flex;
@@ -252,13 +216,9 @@
     }
 
     .requirement-list li,
-    .subpoints li{
-      margin-bottom:.55rem;
-    }
+    .subpoints li{ margin-bottom:.55rem; }
 
-    .subpoints li strong{
-      color:#0f172a;
-    }
+    .subpoints li strong{ color:#0f172a; }
 
     .divider-soft{
       height:1px;
@@ -266,20 +226,10 @@
       margin:1.2rem 0;
     }
 
-    .copy-btn{
-      white-space:nowrap;
-    }
+    .copy-btn{ white-space:nowrap; }
+    .footer-note{ color:var(--muted); font-size:.95rem; }
 
-    .footer-note{
-      color:var(--muted);
-      font-size:.95rem;
-    }
-
-    .sticky-nav{
-      position: sticky;
-      top: 12px;
-      z-index: 10;
-    }
+    .sticky-nav{ position: sticky; top: 12px; z-index: 10; }
 
     .quick-nav .list-group-item{
       border:none;
@@ -311,24 +261,14 @@
     }
 
     @media (max-width: 991.98px){
-      .meta-grid{
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .sticky-nav{
-        position: static;
-      }
+      .meta-grid{ grid-template-columns: repeat(2, 1fr); }
+      .sticky-nav{ position: static; }
     }
 
     @media (max-width: 575.98px){
-      .meta-grid{
-        grid-template-columns: 1fr;
-      }
-      .exercise-title{
-        font-size:1.05rem;
-      }
-      .hero{
-        border-radius:22px;
-      }
+      .meta-grid{ grid-template-columns: 1fr; }
+      .exercise-title{ font-size:1.05rem; }
+      .hero{ border-radius:22px; }
     }
   </style>
 </head>
@@ -336,48 +276,49 @@
 
   <div class="exam-shell">
 
-  <section class="hero p-4 p-lg-5 mb-4">
-  <div class="row g-4 align-items-center">
-    <div class="col-12">
-      <span class="hero-badge mb-3">
-        <i class="bi bi-mortarboard-fill"></i>
-        Técnico Superior en Desarrollo de Aplicaciones Multiplataforma · [0485 - Programación]
-      </span>
+    <!-- ── HERO ─────────────────────────────────────────────────────────── -->
+    <section class="hero p-4 p-lg-5 mb-4">
+      <div class="row g-4 align-items-center">
+        <div class="col-12">
+          <span class="hero-badge mb-3">
+            <i class="bi bi-mortarboard-fill"></i>
+            Técnico Superior en Desarrollo de Aplicaciones Multiplataforma · [0485 - Programación]
+          </span>
 
-      <h1 class="display-6 fw-bold mb-3">Prueba 2TRI · Programación</h1>
+          <h1 class="display-6 fw-bold mb-3">Prueba 3TRI · Programación</h1>
 
-      <p class="mb-4 fs-5 opacity-75">
-        Evaluación práctica orientada a POO, interfaces, herencia, matrices y ordenación con Comparable y Comparator.
-      </p>
+          <p class="mb-4 fs-5 opacity-75">
+            Evaluación práctica orientada a POO, interfaces, herencia, colecciones, Streams y operaciones sobre datos.
+          </p>
 
-      <div class="meta-grid meta-grid-compact">
-        <div class="meta-item">
-          <div class="label">Centro</div>
-          <div class="value">IES Camas - Antonio Brisquet</div>
-        </div>
-
-        <div class="meta-item">
-          <div class="label">Fecha</div>
-          <div class="value">17/03/26</div>
-        </div>
-
-        <div class="meta-item">
-          <div class="label">Curso</div>
-          <div class="value">2025/2026</div>
-        </div>
-
-        <div class="meta-item">
-          <div class="label">Duración</div>
-          <div class="value">2 horas</div>
+          <div class="meta-grid">
+            <div class="meta-item">
+              <div class="label">Centro</div>
+              <div class="value">IES Camas - Antonio Brisquet</div>
+            </div>
+            <div class="meta-item">
+              <div class="label">Fecha</div>
+              <div class="value">21/04/26</div>
+            </div>
+            <div class="meta-item">
+              <div class="label">Curso</div>
+              <div class="value">2025/2026</div>
+            </div>
+            <div class="meta-item">
+              <div class="label">Duración</div>
+              <div class="value">2 horas</div>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
     <div class="row g-4">
+
+      <!-- ── SIDEBAR ──────────────────────────────────────────────────────── -->
       <div class="col-lg-4 col-xl-3">
         <div class="sticky-nav">
+
           <div class="card-soft p-3 mb-4">
             <h2 class="section-title mb-3">
               <span class="icon"><i class="bi bi-compass-fill"></i></span>
@@ -412,11 +353,14 @@
               </tbody>
             </table>
           </div>
+
         </div>
       </div>
 
+      <!-- ── MAIN CONTENT ─────────────────────────────────────────────────── -->
       <div class="col-lg-8 col-xl-9">
 
+        <!-- INSTRUCCIONES -->
         <section id="instrucciones" class="card-soft p-4 mb-4">
           <h2 class="section-title mb-3">
             <span class="icon"><i class="bi bi-exclamation-diamond-fill"></i></span>
@@ -443,6 +387,7 @@
                   <li>Orden y legibilidad.</li>
                   <li>Nombres claros y coherentes.</li>
                   <li>Uso correcto de POO, interfaces y herencia.</li>
+                  <li>Uso apropiado de colecciones y Streams.</li>
                   <li>Manejo de errores cuando proceda.</li>
                 </ul>
               </div>
@@ -450,6 +395,7 @@
           </div>
         </section>
 
+        <!-- MAVEN -->
         <section id="maven" class="card-soft p-4 mb-4">
           <h2 class="section-title mb-3">
             <span class="icon"><i class="bi bi-terminal-fill"></i></span>
@@ -461,7 +407,7 @@
           </div>
 
           <div class="code-box mb-3">
-<code id="mavenCommand">mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-quickstart -DarchetypeVersion=1.5 -DgroupId=es.iescamas.programacion -DartifactId=Prueba2TRI -Dversion=1.0.0-SNAPSHOT -DjavaCompilerVersion=17 -DjunitVersion=5.11.0 -DinteractiveMode=false</code>
+<code id="mavenCommand">mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-quickstart -DarchetypeVersion=1.5 -DgroupId=es.iescamas.programacion -DartifactId=Prueba3TRI -Dversion=1.0.0-SNAPSHOT -DjavaCompilerVersion=17 -DjunitVersion=5.11.0 -DinteractiveMode=false</code>
           </div>
 
           <div class="d-flex flex-wrap gap-2 align-items-center">
@@ -472,6 +418,7 @@
           </div>
         </section>
 
+        <!-- ENTREGA -->
         <section id="entrega" class="card-soft p-4 mb-4">
           <h2 class="section-title mb-3">
             <span class="icon"><i class="bi bi-cloud-arrow-up-fill"></i></span>
@@ -491,6 +438,7 @@ Ejercicio 4: es.iescamas.programacion.ej4</code>
           </div>
         </section>
 
+        <!-- ═══════════════════ EJERCICIO 1 ═══════════════════ -->
         <section id="ej1" class="exercise-card mb-4">
           <div class="exercise-head d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
@@ -502,21 +450,49 @@ Ejercicio 4: es.iescamas.programacion.ej4</code>
 
           <div class="exercise-body">
             <p>
-              Crea la clase <strong>Libro</strong> con los atributos privados
-              <code>titulo</code> (<code>String</code>), <code>autor</code> (<code>String</code>),
-              <code>anyo</code> (<code>int</code>) y <code>precio</code> (<code>double</code>).
+              Crea la clase <strong>Pelicula</strong> con los atributos privados
+              <code>titulo</code> (<code>String</code>), <code>director</code> (<code>String</code>),
+              <code>anyoEstreno</code> (<code>int</code>) y <code>duracionMinutos</code> (<code>int</code>).
             </p>
 
             <ol class="subpoints ps-3">
-              <li><strong>a)</strong> Constructor con los cuatro parámetros. Getters y setters para cada atributo. <span class="mini-label mini-primary">[1,0 pt]</span></li>
-              <li><strong>b)</strong> Método <code>mostrarFicha()</code> que imprima:
-                <code>[año] Título — Autor (X,XX €)</code>. <span class="mini-label mini-primary">[0,5 pts]</span></li>
-              <li><strong>c)</strong> En el <code>main</code>: crea dos objetos <code>Libro</code> y usa <code>if-else</code> para mostrar cuál es más reciente. Si son iguales, imprime <code>"Misma edición"</code>. <span class="mini-label mini-primary">[0,5 pts]</span></li>
-              <li><strong>d)</strong> Con un bucle <code>for</code>, muestra el precio de un libro aplicando descuentos del 5 %, 10 %, 15 % y 20 %, indicando el porcentaje en cada línea. <span class="mini-label mini-primary">[0,5 pts]</span></li>
+              <li>
+                <strong>a)</strong> Constructor con los cuatro parámetros. Getters y setters para cada atributo.
+                <span class="mini-label mini-primary">[1,0 pt]</span>
+              </li>
+
+              <li>
+                <strong>b)</strong> Método <code>mostrarFicha()</code> que imprima la información con el formato:
+                <div class="code-box mt-2">
+<code>[año] Título — Director (XXX min)</code>
+                </div>
+                <span class="mini-label mini-primary mt-2">[0,5 pts]</span>
+              </li>
+
+              <li>
+                <strong>c)</strong> En el <code>main</code>: crea dos objetos <code>Pelicula</code> y usa
+                <code>if-else</code> para mostrar cuál tiene mayor duración. Si duran lo mismo, imprime
+                <code>"Misma duración"</code>.
+                <span class="mini-label mini-primary">[0,5 pts]</span>
+              </li>
+
+              <li>
+                <strong>d)</strong> Con un bucle <code>for</code>, clasifica la película según su duración mostrando
+                una etiqueta diferente para cada rango:
+                <ul class="requirement-list mt-2">
+                  <li>Menos de 60 minutos → <code>"Cortometraje"</code></li>
+                  <li>Entre 60 y 90 minutos → <code>"Película corta"</code></li>
+                  <li>Entre 91 y 120 minutos → <code>"Duración estándar"</code></li>
+                  <li>Más de 120 minutos → <code>"Película larga"</code></li>
+                </ul>
+                Aplica la clasificación a cada película del array creado en el apartado c) e imprime la etiqueta junto a su título.
+                <span class="mini-label mini-primary">[0,5 pts]</span>
+              </li>
             </ol>
           </div>
         </section>
 
+        <!-- ═══════════════════ EJERCICIO 2 ═══════════════════ -->
         <section id="ej2" class="exercise-card mb-4">
           <div class="exercise-head d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
@@ -528,11 +504,12 @@ Ejercicio 4: es.iescamas.programacion.ej4</code>
 
           <div class="exercise-body">
             <p>
-              El sistema de la biblioteca necesita estandarizar cómo se muestran los objetos en el catálogo.
+              El sistema de la videoteca necesita estandarizar cómo se muestran los objetos en el catálogo.
             </p>
 
             <ol class="subpoints ps-3">
-              <li><strong>a)</strong> Define la interfaz <code>Catalogable</code> con dos métodos:
+              <li>
+                <strong>a)</strong> Define la interfaz <code>Catalogable</code> con dos métodos:
                 <ul class="requirement-list mt-2">
                   <li><code>String getCodigo()</code></li>
                   <li><code>void mostrarEnCatalogo()</code></li>
@@ -541,121 +518,178 @@ Ejercicio 4: es.iescamas.programacion.ej4</code>
                 <span class="mini-label mini-primary ms-1">[0,5 pts]</span>
               </li>
 
-              <li><strong>b)</strong> Haz que <code>Libro</code> implemente <code>Catalogable</code>.
+              <li>
+                <strong>b)</strong> Haz que <code>Pelicula</code> implemente <code>Catalogable</code>.
                 <ul class="requirement-list mt-2">
-                  <li>El código se forma concatenando <code>"LIB-"</code>, el año y las tres primeras letras del título en mayúsculas.</li>
+                  <li>El código se forma concatenando <code>"PEL-"</code>, el año de estreno y las tres primeras letras del título en mayúsculas.</li>
                   <li>El método <code>mostrarEnCatalogo()</code> llamará a <code>mostrarFicha()</code> y añadirá el código entre corchetes al final.</li>
                 </ul>
-
                 <div class="code-box mt-2">
-<code>[2020] ... (9,99 €) [LIB-2020-SOL]</code>
+<code>[2019] El Irlandés — Scorsese (209 min) [PEL-2019-ELI]</code>
                 </div>
+                <span class="mini-label mini-primary mt-2">[0,75 pts]</span>
               </li>
 
-              <li><strong>c)</strong> Crea <code>LibroDigital</code> que herede de <code>Libro</code> y añada el atributo privado <code>formato</code> (<code>String</code>, p. ej. <code>"EPUB"</code>).
-                Añade constructor con <code>super()</code>, getter/setter y sobreescribe <code>mostrarEnCatalogo()</code> para mostrar también el formato.
-                <span class="mini-label mini-primary">[0,75 pts]</span></li>
+              <li>
+                <strong>c)</strong> Crea <code>PeliculaAnimacion</code> que herede de <code>Pelicula</code> y añada el atributo privado
+                <code>estudio</code> (<code>String</code>, p. ej. <code>"Pixar"</code>).
+                Añade constructor con <code>super()</code>, getter/setter y sobreescribe <code>mostrarEnCatalogo()</code>
+                para mostrar también el estudio de animación.
+                <span class="mini-label mini-primary">[0,75 pts]</span>
+              </li>
 
-              <li><strong>d)</strong> En el <code>main</code>: crea un <code>Libro</code> y un <code>LibroDigital</code>, guárdalos en un array <code>Catalogable[]</code> y recórrelo llamando a <code>mostrarEnCatalogo()</code>.
+              <li>
+                <strong>d)</strong> En el <code>main</code>: crea una <code>Pelicula</code> y una <code>PeliculaAnimacion</code>,
+                guárdalas en un array <code>Catalogable[]</code> y recórrelo llamando a <code>mostrarEnCatalogo()</code>.
                 Añade un comentario explicando qué concepto OOP demuestra.
-                <span class="mini-label mini-primary">[0,5 pts]</span></li>
+                <span class="mini-label mini-primary">[0,5 pts]</span>
+              </li>
             </ol>
           </div>
         </section>
 
+        <!-- ═══════════════════ EJERCICIO 3 ═══════════════════ -->
         <section id="ej3" class="exercise-card mb-4">
           <div class="exercise-head d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <div>
-              <h2 class="exercise-title">Ejercicio 3 · Interfaz OperableMatriz y herencia</h2>
-              <div class="text-secondary">Matrices, interfaz, clase base, herencia y polimorfismo</div>
+              <h2 class="exercise-title">Ejercicio 3 · Gestión con ArrayList e Interfaces</h2>
+              <div class="text-secondary">ArrayList, interfaz funcional, búsqueda, filtrado y ordenación</div>
             </div>
             <span class="score-badge"><i class="bi bi-star-fill"></i> 2,5 puntos</span>
           </div>
 
           <div class="exercise-body">
             <p>
-              El sistema necesita estandarizar cómo se trabajan las matrices de datos.
+              El sistema necesita gestionar colecciones de películas de forma eficiente usando listas dinámicas.
             </p>
 
             <ol class="subpoints ps-3">
-              <li><strong>a)</strong> Define la interfaz <code>OperableMatriz</code> con dos métodos:
+              <li>
+                <strong>a)</strong> Define la interfaz <code>Gestionable&lt;T&gt;</code> con los siguientes métodos:
                 <ul class="requirement-list mt-2">
-                  <li><code>int[][] sumar(int[][] otra)</code></li>
-                  <li><code>void mostrarResultado()</code></li>
-                </ul>
-                <span class="text-secondary">(Nota: <code>mostrarResultado()</code> imprime por consola, no devuelve <code>String</code>)</span>
-                <span class="mini-label mini-primary ms-1">[0,5 pts]</span>
-              </li>
-
-              <li><strong>b)</strong> Crea la clase <code>MatrizDatos</code> con el atributo privado <code>datos</code> (<code>int[][]</code>).
-                Añade constructor, getter y setter. Haz que implemente <code>OperableMatriz</code>.
-                <ul class="requirement-list mt-2">
-                  <li>El método <code>sumar(int[][] otra)</code> devolverá una nueva matriz resultado de sumar ambas matrices.</li>
-                  <li>Si <code>otra</code> es <code>null</code> o no tiene las mismas dimensiones, lanzará <code>IllegalArgumentException</code>.</li>
-                  <li>El método <code>mostrarResultado()</code> imprimirá la matriz por consola.</li>
-                </ul>
-                <span class="mini-label mini-primary">[1,0 pt]</span>
-              </li>
-
-              <li><strong>c)</strong> Crea <code>MatrizCuadrada</code> que herede de <code>MatrizDatos</code>.
-                Sobrescribe <code>mostrarResultado()</code> para añadir al final el tamaño de la matriz, por ejemplo:
-                <div class="code-box mt-2">
-<code>Matriz cuadrada: 3 x 3</code>
-                </div>
-                <span class="mini-label mini-primary mt-2">[0,5 pts]</span>
-              </li>
-
-              <li><strong>d)</strong> En el <code>main</code>: crea un objeto <code>MatrizDatos</code> y un objeto <code>MatrizCuadrada</code>, guárdalos en un array <code>OperableMatriz[]</code> y recórrelo llamando a <code>mostrarResultado()</code>.
-                Añade un comentario explicando qué concepto OOP demuestra.
-                <span class="mini-label mini-primary">[0,5 pts]</span></li>
-            </ol>
-          </div>
-        </section>
-
-        <section id="ej4" class="exercise-card mb-4">
-          <div class="exercise-head d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
-            <div>
-              <h2 class="exercise-title">Ejercicio 4 · Comparable y Comparator</h2>
-              <div class="text-secondary">Orden natural, comparadores externos y ordenación de arrays de objetos</div>
-            </div>
-            <span class="score-badge"><i class="bi bi-star-fill"></i> 2,5 puntos</span>
-          </div>
-
-          <div class="exercise-body">
-            <p>
-              El sistema necesita ordenar los libros de diferentes maneras.
-            </p>
-
-            <ol class="subpoints ps-3">
-              <li><strong>a)</strong> Haz que la clase <code>Libro</code> implemente la interfaz <code>Comparable&lt;Libro&gt;</code> para definir el orden natural por título en orden alfabético.
-                Implementa el método <code>compareTo(Libro otro)</code>.
-                <span class="mini-label mini-primary">[0,75 pts]</span></li>
-
-              <li><strong>b)</strong> Crea la clase <code>ComparadorPorAnyo</code> que implemente <code>Comparator&lt;Libro&gt;</code>.
-                Debe permitir ordenar los libros por año de publicación, del más antiguo al más reciente.
-                <span class="mini-label mini-primary">[0,5 pts]</span></li>
-
-              <li><strong>c)</strong> Crea la clase <code>ComparadorPorPrecio</code> que implemente <code>Comparator&lt;Libro&gt;</code>.
-                Debe permitir ordenar los libros por precio, de menor a mayor.
-                <span class="mini-label mini-primary">[0,5 pts]</span></li>
-
-              <li><strong>d)</strong> En el <code>main</code>:
-                <ul class="requirement-list mt-2">
-                  <li>Crea un array de al menos 4 objetos <code>Libro</code>.</li>
-                  <li>Ordénalo primero usando el orden natural (<code>Comparable</code>).</li>
-                  <li>Después ordénalo por año usando <code>ComparadorPorAnyo</code>.</li>
-                  <li>Finalmente ordénalo por precio usando <code>ComparadorPorPrecio</code>.</li>
-                  <li>Muestra el contenido del array tras cada ordenación usando <code>mostrarFicha()</code>.</li>
+                  <li><code>void agregar(T elemento)</code></li>
+                  <li><code>boolean eliminar(T elemento)</code></li>
+                  <li><code>T buscarPorTitulo(String titulo)</code></li>
+                  <li><code>void mostrarTodos()</code></li>
                 </ul>
                 <span class="mini-label mini-primary">[0,5 pts]</span>
               </li>
 
-              <li><strong>e)</strong> Añade un comentario explicando qué diferencia hay entre <code>Comparable</code> y <code>Comparator</code>.
-                <span class="mini-label mini-primary">[0,25 pts]</span></li>
+              <li>
+                <strong>b)</strong> Crea la clase <code>Videoteca</code> que implemente <code>Gestionable&lt;Pelicula&gt;</code>
+                usando internamente un <code>ArrayList&lt;Pelicula&gt;</code>.
+                <ul class="requirement-list mt-2">
+                  <li><code>agregar(Pelicula p)</code> añade la película si no existe ya una con el mismo título (ignora mayúsculas). Si ya existe, lanza <code>IllegalArgumentException</code> con un mensaje descriptivo.</li>
+                  <li><code>eliminar(Pelicula p)</code> elimina la película por referencia y devuelve <code>true</code> si se eliminó, <code>false</code> en caso contrario.</li>
+                  <li><code>buscarPorTitulo(String titulo)</code> devuelve la primera película cuyo título contenga la cadena buscada (sin distinguir mayúsculas) o <code>null</code> si no se encuentra.</li>
+                  <li><code>mostrarTodos()</code> llama a <code>mostrarFicha()</code> de cada película.</li>
+                </ul>
+                <span class="mini-label mini-primary">[1,0 pt]</span>
+              </li>
+
+              <li>
+                <strong>c)</strong> Añade a <code>Videoteca</code> el método
+                <code>List&lt;Pelicula&gt; filtrarPorDirector(String director)</code>
+                que devuelva un nuevo <code>ArrayList</code> solo con las películas de ese director
+                (sin distinguir mayúsculas).
+                <span class="mini-label mini-primary">[0,5 pts]</span>
+              </li>
+
+              <li>
+                <strong>d)</strong> En el <code>main</code>:
+                <ul class="requirement-list mt-2">
+                  <li>Crea una <code>Videoteca</code> y añade al menos 5 películas.</li>
+                  <li>Intenta añadir una película duplicada y captura la excepción mostrando el mensaje.</li>
+                  <li>Busca una película por título parcial e imprime su ficha si se encuentra.</li>
+                  <li>Filtra por director e imprime las películas resultantes.</li>
+                </ul>
+                <span class="mini-label mini-primary">[0,5 pts]</span>
+              </li>
             </ol>
           </div>
         </section>
 
+        <!-- ═══════════════════ EJERCICIO 4 ═══════════════════ -->
+        <section id="ej4" class="exercise-card mb-4">
+          <div class="exercise-head d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
+            <div>
+              <h2 class="exercise-title">Ejercicio 4 · Streams, Listas e Iterator</h2>
+              <div class="text-secondary">Stream API, List, Iterator y recorrido de colecciones</div>
+            </div>
+            <span class="score-badge"><i class="bi bi-star-fill"></i> 2,5 puntos</span>
+          </div>
+
+          <div class="exercise-body">
+            <p>
+              El sistema necesita analizar, recorrer y transformar la colección de películas de la
+              <code>Videoteca</code> del ejercicio anterior usando distintos mecanismos de Java.
+            </p>
+
+            <ol class="subpoints ps-3">
+              <li>
+                <strong>a)</strong> Añade a <code>Videoteca</code> el método
+                <code>List&lt;Pelicula&gt; getPeliculas()</code> que devuelva la lista interna de películas.
+                A continuación, en el <code>main</code>, recorre esa lista de <strong>tres formas distintas</strong>
+                imprimiendo el título de cada película en cada caso:
+                <ul class="requirement-list mt-2">
+                  <li>Con un bucle <code>for</code> clásico usando índice.</li>
+                  <li>Con un bucle <code>for-each</code>.</li>
+                  <li>Con un <code>Iterator&lt;Pelicula&gt;</code> obtenido mediante <code>iterator()</code>.</li>
+                </ul>
+                Añade un comentario explicando en qué situación es preferible usar <code>Iterator</code>
+                frente a un <code>for-each</code>.
+                <span class="mini-label mini-primary">[0,75 pts]</span>
+              </li>
+
+              <li>
+                <strong>b)</strong> Usa un <code>Iterator</code> para eliminar de la lista todas las películas
+                con una duración inferior a 90 minutos, sin lanzar <code>ConcurrentModificationException</code>.
+                Imprime la lista resultante usando <code>mostrarFicha()</code>.
+                <span class="mini-label mini-primary">[0,5 pts]</span>
+              </li>
+
+              <li>
+                <strong>c)</strong> A partir de la lista de películas de la <code>Videoteca</code>,
+                usa la <strong>Stream API</strong> para realizar cada una de las siguientes operaciones
+                <em>de forma independiente</em> (abre un nuevo stream en cada caso):
+                <ul class="requirement-list mt-2">
+                  <li>Filtrar las películas estrenadas a partir del año 2000 e imprimir sus títulos
+                      (<code>filter</code> + <code>forEach</code>).</li>
+                  <li>Obtener un <code>List&lt;String&gt;</code> con los títulos de todas las películas
+                      en mayúsculas (<code>map</code> + <code>collect</code>) e imprimirlo.</li>
+                  <li>Calcular la duración media de todas las películas e imprimirla
+                      (<code>mapToInt</code> + <code>average</code>).</li>
+                  <li>Ordenar las películas por año de estreno de mayor a menor con <code>sorted</code>,
+                      recogerlas en una nueva lista e imprimir la ficha de cada una.</li>
+                </ul>
+                Precede cada bloque con un mensaje que identifique la operación que se está mostrando.
+                <span class="mini-label mini-primary">[1,0 pt]</span>
+              </li>
+
+              <li>
+                <strong>d)</strong> Usando un Stream sobre la lista de películas, comprueba con
+                <code>anyMatch</code> si existe alguna película con una duración superior a 120 minutos.
+                Imprime <code>"Hay películas largas"</code> o <code>"No hay películas largas"</code>
+                según el resultado.
+                <div class="callout mt-2">
+                  <strong>¿Qué es <code>anyMatch</code>?</strong> Es una operación terminal de Stream que
+                  recibe una condición y devuelve <code>true</code> en cuanto encuentra
+                  <em>al menos un elemento</em> que la cumpla, o <code>false</code> si ninguno la cumple.
+                  Equivale a preguntar: <em>"¿hay alguno que…?"</em><br>
+                  El tipo de retorno de <code>stream().anyMatch(...)</code> es <code>boolean</code>,
+                  por lo que puede usarse directamente en un <code>if</code>.
+                </div>
+                <div class="code-box mt-2">
+<code>// Ejemplo de salida esperada
+Hay películas largas</code>
+                </div>
+                <span class="mini-label mini-primary mt-2">[0,25 pts]</span>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- RECORDATORIO FINAL -->
         <section class="card-soft p-4">
           <h2 class="section-title mb-3">
             <span class="icon"><i class="bi bi-check2-square"></i></span>
@@ -680,7 +714,7 @@ Ejercicio 4: es.iescamas.programacion.ej4</code>
                 <ul class="mb-0">
                   <li>Orden y presentación.</li>
                   <li>Comentarios breves y útiles.</li>
-                  <li>Uso correcto de herencia e interfaces.</li>
+                  <li>Uso correcto de colecciones y Streams.</li>
                 </ul>
               </div>
             </div>
@@ -703,15 +737,14 @@ Ejercicio 4: es.iescamas.programacion.ej4</code>
           </p>
         </section>
 
-      </div>
-    </div>
-  </div>
+      </div><!-- /col main -->
+    </div><!-- /row -->
+  </div><!-- /exam-shell -->
 
   <script>
     function copiarComando() {
       const texto = document.getElementById('mavenCommand').innerText.trim();
       const estado = document.getElementById('copyStatus');
-
       navigator.clipboard.writeText(texto)
         .then(() => {
           estado.textContent = 'Comando copiado al portapapeles.';
